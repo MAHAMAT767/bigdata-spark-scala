@@ -1,0 +1,37 @@
+﻿id_vente,date_vente,pays,produit,quantite,prix_unitaire
+1,2025-01-03,France,Ciment,10,50
+2,2025-01-03,Sénégal,Fer à béton,5,100
+3,2025-02-10,Mali,Sable,100,10
+4,2025-02-11,France,Fer à béton,7,120
+5,2025-03-05,Sénégal,Ciment,15,60
+6,2025-03-20,Côte d’Ivoire,Gravier,50,30
+7,2025-02-17,Niger,Ciment,108,30
+8,2025-02-12,Côte d’Ivoire,Gravier,143,30
+9,2025-04-17,Niger,Fer à béton,16,80
+10,2025-04-08,Burkina Faso,Gravier,52,120
+11,2025-10-19,Mali,Fer à béton,108,40
+12,2025-06-14,Côte d’Ivoire,Peinture,62,10
+13,2025-06-30,Mali,Peinture,35,60
+14,2025-03-29,Sénégal,Tuyau PVC,122,60
+15,2025-08-28,Sénégal,Tuyau PVC,168,10
+16,2025-01-10,Côte d’Ivoire,Fer à béton,127,40
+17,2025-02-24,Burkina Faso,Sable,150,10
+18,2025-06-25,Burkina Faso,Ciment,56,60
+19,2025-05-12,Mali,Tuyau PVC,75,60
+20,2025-01-08,Burkina Faso,Fer à béton,62,50
+21,2025-05-23,Burkina Faso,Peinture,194,60
+22,2025-05-12,Sénégal,Fer à béton,131,30
+23,2025-09-22,Niger,Fer à béton,195,10
+24,2025-08-22,Sénégal,Gravier,98,30
+25,2025-01-28,Burkina Faso,Tuyau PVC,189,30
+26,2025-01-12,Côte d’Ivoire,Fer à béton,36,60
+27,2025-02-06,Mali,Fer à béton,184,20
+28,2025-09-03,Burkina Faso,Sable,94,150
+29,2025-06-04,Niger,Tuyau PVC,148,40
+30,2025-10-10,Sénégal,Sable,94,10
+31,2025-04-29,Mali,Ciment,22,100
+32,2025-02-04,Niger,Tuyau PVC,60,80
+33,2025-02-14,Mali,Tuyau PVC,116,30
+34,2025-02-16,Niger,Peinture,137,120
+35,2025-04-01,Sénégal,Peinture,156,40
+36,2025-02-15,Burkina Faso,Fer à béton,84,100
